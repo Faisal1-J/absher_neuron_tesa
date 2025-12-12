@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+  
+  /* RTL Support */
+  * {
+    direction: rtl;
+  }
+  
+  /* Better spacing for mobile */
+  @media (max-width: 640px) {
+    section {
+      @apply py-12;
+    }
+    
+    h1, h2, h3 {
+      @apply leading-tight;
+    }
+  }
+}
+
+@layer utilities {
+  .font-arabic {
+    font-family: var(--font-cairo), 'Cairo', 'Tajawal', system-ui, sans-serif;
+  }
+}
+
