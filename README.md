@@ -1,5 +1,7 @@
 # Absher Neuron 2.0
 
+> **Absher Hackathon MVP (2025).** Front-end for an AI concept that builds a behavioral identity for each user and flags abnormal activity such as account compromise. Built with Next.js 14, TypeScript and Tailwind CSS, with an Arabic (RTL) interface.
+
 المنظومة العصبية الوطنية للتنبؤ الأمني والهوية السلوكية
 
 ## نظرة عامة

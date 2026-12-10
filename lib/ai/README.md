@@ -16,7 +16,7 @@
 ## كيفية نسخ ملفات .pkl
 
 1. افتح File Explorer
-2. اذهب إلى: `C:\Users\96659\Downloads\absher_neuron\models`
+2. اذهب إلى مجلد `models` في مشروع `absher_neuron` الأصلي
 3. انسخ الملفين:
    - `typing_model.pkl`
    - `device_model.pkl`
@@ -50,7 +50,7 @@
 ## كيفية نسخ ملفات .pkl
 
 1. افتح File Explorer
-2. اذهب إلى: `C:\Users\96659\Downloads\absher_neuron\models`
+2. اذهب إلى مجلد `models` في مشروع `absher_neuron` الأصلي
 3. انسخ الملفين:
    - `typing_model.pkl`
    - `device_model.pkl`
